@@ -1,9 +1,3 @@
-Copy the Markdown below directly into your GitHub `README.md` file.
-
-markdown
-
-````markdown
-
 # 💰 ELF Finance Tracker
 
 A desktop-based personal finance management application built using **Python, PyQt6, and SQLite**. ELF Finance Tracker helps users manage bank accounts, track income and expenses, monitor loans and liabilities, and handle recurring transactions through a single application.
